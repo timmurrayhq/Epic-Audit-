@@ -1,0 +1,5 @@
+# Runtime downloads and build artifacts produced by assemble_reel.py
+assets/
+build/
+goamplify_wsmd_reel.mp4
+__pycache__/
